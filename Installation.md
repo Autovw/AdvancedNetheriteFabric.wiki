@@ -21,5 +21,6 @@ Step 5:
 
 Step 6: (optional)
 * Install [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) for an in-game mod menu overview.
+* Install [Detail Armor Bar](https://www.curseforge.com/minecraft/mc-mods/detail-armor-bar) for a better armor bar overlay.
 
 If you are still having problems with installing Advanced Netherite you can join my [Discord Server](https://discord.com/invite/KP3BBatuw5) or if you experience crashes [please report it to the issue tracker](https://github.com/Autovw/AdvancedNetheriteFabric/issues).
