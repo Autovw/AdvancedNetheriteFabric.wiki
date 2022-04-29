@@ -2,4 +2,4 @@
 
 * [Home](https://github.com/Autovw/AdvancedNetheriteFabric/wiki)
 * [Installation](https://github.com/Autovw/AdvancedNetheriteFabric/wiki/Installation)
-* [Features: Forge vs Fabric](https://github.com/Autovw/AdvancedNetheriteFabric/wiki/Features:-Fabric-vs-Forge)
+* [Features: Forge vs Fabric](https://github.com/Autovw/AdvancedNetheriteFabric/wiki/Features-Fabric-vs-Forge)
